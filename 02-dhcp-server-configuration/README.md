@@ -60,3 +60,6 @@ Screenshots of the topology, router configuration and PC IP configurations will 
 
 ### 6. Routing Tables
 ![Routing Table](screenshots/routing-table.png)
+
+### 7. Client IP Assignment 
+![Client IP Assignment](screenshots/client-ip-assignment.png)
