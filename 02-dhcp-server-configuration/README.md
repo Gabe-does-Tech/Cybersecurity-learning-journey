@@ -50,13 +50,13 @@ Screenshots of the topology, router configuration and PC IP configurations will 
 ![DHCP Server](screenshots/dhcp-server-ip.png)
 
 ### 3. DHCP Pool Configuration
-![DHCP Pools](screenshots/dhcp-pools.png)
+![DHCP Pools](screenshots/dhcp-pool.png)
 
 ### 4. RIP Configuration
-![RIP Configuration](screenshots/rip-configuration.png)
+![RIP Configuration](screenshots/rip-config.png)
 
 ### 5. Connectivity Testing
-![Connectivity Tests](screenshots/connectivity-tests.png)
+![Connectivity Tests](screenshots/connectivity-test.png)
 
 ### 6. Routing Tables
 ![Routing Table](screenshots/routing-table.png)
