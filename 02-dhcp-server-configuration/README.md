@@ -41,5 +41,22 @@ Key concepts, challenges and practical knowledge gained from this exercise will 
 
 Screenshots of the topology, router configuration and PC IP configurations will be uploaded here.
 
+## Project Evidence
+
+### 1. Network Topology
 ![Network Topology](screenshots/network-topology.png)
 
+### 2. DHCP Server Configuration
+![DHCP Server](screenshots/dhcp-server-ip.png)
+
+### 3. DHCP Pool Configuration
+![DHCP Pools](screenshots/dhcp-pools.png)
+
+### 4. RIP Configuration
+![RIP Configuration](screenshots/rip-configuration.png)
+
+### 5. Connectivity Testing
+![Connectivity Tests](screenshots/connectivity-tests.png)
+
+### 6. Routing Tables
+![Routing Table](screenshots/routing-table.png)
