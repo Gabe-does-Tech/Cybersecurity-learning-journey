@@ -42,3 +42,4 @@ Key concepts, challenges and practical knowledge gained from this exercise will 
 Screenshots of the topology, router configuration and PC IP configurations will be uploaded here.
 
 ![Network Topology](screenshots/network-topology.png)
+
