@@ -7,7 +7,6 @@ This project demonstrates the configuration of a Dynamic Host Configuration Prot
 2. Project Objectives
 
 - Understand how DHCP works.
-- Configure a router as a DHCP server.
 - Create a DHCP address pool.
 - Dynamically assign IP addresses to computers.
 - Verify network connectivity.
@@ -20,6 +19,7 @@ This project demonstrates the configuration of a Dynamic Host Configuration Prot
 - End Devices (PCs)
 - IPv4
 - DHCP
+- PT Server
 
 4. Network Configuration
 
